@@ -1,6 +1,7 @@
 - name: Generate WireGuard keys
   register: wireguard_keys
   changed_when: false
+  no_log: true
   # noqa risky-shell-pipe
   ansible.builtin.shell: |
     umask 077
